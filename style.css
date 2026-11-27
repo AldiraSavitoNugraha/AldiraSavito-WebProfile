@@ -51,6 +51,11 @@ a {
 .navbar,
 .nav-links,
 .hero-actions,
+#current-year {
+  color: var(--gold);
+  font-weight: 600;
+}
+
 .footer-content {
   display: flex;
   align-items: center;
