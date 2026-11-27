@@ -16,4 +16,4 @@ navLinks.addEventListener("click", (event) => {
   }
 });
 
-document.querySelector("#current-year").textContent = new Date().getFullYear();
+document.getElementById("current-year").textContent = new Date().getFullYear();
